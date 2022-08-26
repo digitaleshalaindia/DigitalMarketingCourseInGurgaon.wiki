@@ -2,7 +2,7 @@ Welcome to the DigitalMarketingCourseInGurgaon wiki!
 # * * * **The truth doesn't have to hurt when it comes to social media.**
 Why should you believe an ad when you can get information from social media? Would you put more faith in an ad than in the advice and reviews of your friends? You wouldn't, right? So, I think that Social Media is the most honest way to market your business. Call us for [Digital Marketing Course in Gurgaon](https://digitaleshala.com/index.php/digital-marketing-course-in-gurgaon-institute-in-gurgaon/).
 
-**## Let's talk about some important things for your business:**
+**## ### **## Let's talk about some important things for your business:****
 
 ### 1. Do you know what people are saying on Social Media sites about your business?
 
@@ -17,7 +17,7 @@ Did you know that 78% of the time, people believe what their peers say, but only
 
 Consumers are willing to give both compliments and complaints. It's easy for a customer to post on Twitter or Facebook about a good or bad experience with your business. A lot of people who use social media post everyday things, like "on my way to work." These are the kinds of customers who won't think it's a bother to write about their experiences with you. More than half of Twitter and Facebook users post every day, so pay attention to what people are saying about you.
 
-**### 3. Search Engine Optimization is driven by exposure on social media (SEO)**
+****### 3. Search Engine Optimization is driven by exposure on social media (SEO)****
 
 SEO is simply a strategy or set of strategies used to get your business a higher ranking on Google and other major search engines. This kind of publicity brings more people to your website, which leads to more sales and, in the long run, a bigger bottom line.
 
